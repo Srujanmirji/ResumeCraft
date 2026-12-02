@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aubergine: #21152A;
+  --color-coral: #FF705B;
+  --color-warm-white: #FFF8F2;
+  --color-paper: #FFFFFF;
+  --color-muted-ink: #62566A;
+  --color-divider: #D8CFD9;
+  --color-control-border: #89788D;
+  --color-error: #B42318;
+  --color-success: #176448;
+
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-aubergine);
+    background-color: var(--color-warm-white);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-coral);
+    outline-offset: 2px;
+  }
+}
